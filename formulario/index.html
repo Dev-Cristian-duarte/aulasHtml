@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário</title>
+</head>
+<body>
+  <!--Exemplo de formulário-->
+  <!--Funções method e action. O Method anexa dados na URL pelos métodos "get" e "post", resumidamente, "get" é para buscas, filtros ou para salvar/favoritar uma página de resultados e o "post" é de uso obrigatório quando se faz o envio de dados sensíveis como senhas e dados pessoais.-->
+  <form method="get" target="_blank" action="" autocomplete="on" novalidate>
+<!--Atributos do <form>, target define onde será exibido o arquivo (em uma nova página ou na mesma) e o autocomplete completa automaticamente o campo preenchido usando dados salvos-->
+
+    <!--A tag <label> define um rótulo para vários elementos de um formulário. No exemplo são os 'inputs'-->
+    <label for="nome">Nome</label>
+    <!--O input é basicamente o campo de entrada de dados e possui vários tipos. Os do exemplo são o type="text" e "password". O text captura caracteres no geral e o password formata o campo como senha, ex: ****-->
+    <input type="text" id="nome"><br>
+    <label for="senha">Senha</label>
+    <input type="password" id="senha">
+    <br>
+    <br>
+    <br>
+    <!--Exemplo de tipos de input com os valores definidos. OBS: Se o label estiver em cima do input, ficará à esquerda no site (ex: HTML (input)) e se estiver abaixo, à direita (ex: (input) HTML)-->
+    <input type="radio" id="html" name="lang" value="HTML">
+    <label for="html">HTML</label>
+    <br>
+    <input type="radio" id="js" name="lang" value="JS">
+    <label for="js">JS</label>
+    <br>
+    <input type="radio" id="css" name="lang" value="CSS">
+    <label for="css">CSS</label>
+    <br>
+    <button type="submit">Envia essa PO$¨%#</button>
+    <br>
+    <br>
+    <!-- Valores
+      type = tipo de input que sera utilizado
+      id =  identificador unico reconhecido pelo label   
+      name = grupo que o radio pertence   
+      value = valor que sera enviado no corpo do formulario
+      label = Etiqueta utilizada para referenciar campo do formulario
+      for = identificador do label (tem que ser o mesmo no do id do input)
+      -->
+      <input type="email">
+      <br>
+      <br>
+    <!--Exemplo de lista suspensa-->
+      <label for="">Lista de nomes</label>
+      <select name="cidades" id="lista">
+        <option value="SP">São Paulo</option>
+        <option value="RJ">Rio de Janeiro</option>
+        <option value="RS">Rio Grande do Sul</option>
+      </select>
+
+      <a href="./codigoAle.html">Códigos do Ale para exemplo de formulário</a>
+  </form>
+</body>
+</html>

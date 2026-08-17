@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario</title>
+  </head>
+  <body>
+    <form method="get" target="_self" action="" autocomplete="off" novalidate>
+      <fieldset>
+        <legend>Formulario</legend>
+        <h2>Qual sua linguagem favorita</h2>
+        <br />
+        <input type="radio" id="js" name="lang" value="js" />
+        <label for="js">JS</label>
+        <br />
+        <input type="radio" id="css" name="lang" value="CSS" />
+        <label for="css">CSS</label>
+        <br />
+        <input type="radio" id="html" name="lang" value="HTML" />
+        <label for="html">HTML</label>
+        <br />
+        <br />
+        <input type="email" />
+        <br />
+        <br />
+        <label for="lista">Lista de Cidades</label>
+        <br />
+        <br />
+        <select name="cidades" id="lista" size="1" multiple>
+          <option value="SP">São Paulo</option>
+          <option value="RJ">Rio de Janeiro</option>
+          <option value="RS">Rio Grande do Sul</option>
+        </select>
+
+        <br />
+        <br />
+        <label for="areaDeTexto">Digite sua Mensagem!</label>
+        <br />
+        <textarea
+          name="mensagem"
+          id="areaDeTexto"
+          maxlength="10"
+          rows="5"
+          cols="50"
+        ></textarea>
+
+        <br />
+        <br />
+        <button type="submit">Bora enviar isso logo</button>
+        <button id="botao" type="submit">teste</button>
+
+        <input list="frutas" />
+        <datalist id="frutas">
+          <option value="abacaxi"></option>
+          <option value="abacate"></option>
+          <option value="laranja"></option>
+          <option value="uva"></option>
+        </datalist>
+
+        <input type="submit" />
+        <input type="text" placeholder="NOME" />
+        <br />
+        <input type="color" />
+        <br />
+        <input type="date" />
+        <br />
+        <input type="datetime-local" />
+        <br>
+        <input type="file">
+        <br>
+        <input type="hidden">
+        <br>
+        <input type="month">
+        <br>
+        <input type="number">
+        <br>
+        <input type="range">
+        <br>
+        <input type="search">
+        <br>
+        <input type="tel" placeholder="(00) 00000-0000">
+        <br>
+        <input type="time">
+        <br>
+        <input type="url">
+        <br>
+        <input type="week">
+      </fieldset>
+    </form>
+  </body>
+</html>
